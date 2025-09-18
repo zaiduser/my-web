@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Website made by zaid</title>
+    <style>
+        /* CSS styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #0077ff;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: #b55100;
+            padding: 0.5rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #0077ff;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #005bb5;
+        }
+
+        footer {
+            text-align: center;
+            background: #222;
+            color: white;
+            padding: 1rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <script>src = "first.js"</script>
+
+    <header>
+        <h1>zaid khan new web</h1>
+        <p>A simple site with HTML, CSS, and JavaScript</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <h2 id="home">Home Section</h2>
+        <p>This is the homepage. Click the button below to see JavaScript in action!</p>
+        <button onclick="showMessage()">Click Me</button>
+
+        <h2 id="about">About</h2>
+        <p>This is the about section of the site.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>You can put your contact details here.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+
+    <script>
+        // JavaScript behavior
+        function showMessage() {
+            alert("Hello! 🎉 You just clicked the button.");
+        }
+    </script>
+
+</body>
+
+</html>
